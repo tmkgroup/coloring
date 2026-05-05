@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-05-05T13:07:07Z",
+  "categories": [
+    {
+      "slug": "animal",
+      "title_vi": "Động vật",
+      "title_en": "Animals",
+      "ids": []
+    },
+    {
+      "slug": "art",
+      "title_vi": "Nghệ thuật",
+      "title_en": "Art",
+      "ids": []
+    },
+    {
+      "slug": "food",
+      "title_vi": "Ẩm thực",
+      "title_en": "Food",
+      "ids": []
+    },
+    {
+      "slug": "nature",
+      "title_vi": "Thiên nhiên",
+      "title_en": "Nature",
+      "ids": []
+    },
+    {
+      "slug": "travel",
+      "title_vi": "Du lịch",
+      "title_en": "Travel",
+      "ids": []
+    }
+  ]
+}
